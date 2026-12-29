@@ -2,9 +2,9 @@
 
 🌐 **Language / Sprache:** [English](installation.md) | [Deutsch](installation.de.md)
 
-## Ãœbersicht
+## Übersicht
 
-Der Musk-Algorithmus Skill kann auf verschiedene Arten in Claude integriert werden. Diese Anleitung deckt alle gÃ¤ngigen Szenarien ab.
+Der Musk-Algorithmus Skill kann auf verschiedene Arten in Claude integriert werden. Diese Anleitung deckt alle gängigen Szenarien ab.
 
 ---
 
@@ -14,37 +14,37 @@ Der Musk-Algorithmus Skill kann auf verschiedene Arten in Claude integriert werd
 - Claude.ai Account (kostenlos oder Pro/Team)
 - Zugriff auf die Skills-Funktion
 
-### Schritt-fÃ¼r-Schritt-Anleitung
+### Schritt-für-Schritt-Anleitung
 
 1. **Skill-Datei herunterladen**
    ```bash
    # Via Browser: Lade SKILL.md von GitHub herunter
    # Via Terminal:
-   curl -O https://raw.githubusercontent.com/[dein-username]/musk-algorithm-skill/main/SKILL.md
+   curl -O https://raw.githubusercontent.com/malkreide/musk-algorithm-skill/main/SKILL.md
    ```
 
 2. **In Claude.ai importieren**
-   - Ã–ffne [claude.ai](https://claude.ai)
+   - Öffne [claude.ai](https://claude.ai)
    - Klicke auf dein Profilbild (unten links)
-   - WÃ¤hle **Einstellungen**
+   - Wähle **Einstellungen**
    - Navigiere zu **Skills**
-   - Klicke auf **+ Skill hinzufÃ¼gen**
-   - WÃ¤hle **Von Datei hochladen**
-   - WÃ¤hle die heruntergeladene `SKILL.md` Datei
+   - Klicke auf **+ Skill hinzufügen**
+   - Wähle **Von Datei hochladen**
+   - Wähle die heruntergeladene `SKILL.md` Datei
    - Klicke **Speichern**
 
 3. **Skill aktivieren**
    - Der Skill ist jetzt in deiner Skill-Bibliothek
-   - Aktiviere ihn global oder nur fÃ¼r bestimmte Projekte
+   - Aktiviere ihn global oder nur für bestimmte Projekte
 
 ### Verifizierung
 
 Teste den Skill mit:
 ```
-Kannst du mir den Musk-Algorithmus erklÃ¤ren?
+Kannst du mir den Musk-Algorithmus erklären?
 ```
 
-Claude sollte die 5 Schritte sequenziell erklÃ¤ren.
+Claude sollte die 5 Schritte sequenziell erklären.
 
 ---
 
@@ -72,7 +72,7 @@ message = client.messages.create(
     messages=[
         {
             "role": "user", 
-            "content": "Analysiere den Prozess fÃ¼r Beschaffungen."
+            "content": "Analysiere den Prozess für Beschaffungen."
         }
     ]
 )
@@ -100,7 +100,7 @@ const message = await client.messages.create({
   messages: [
     {
       role: "user",
-      content: "Analysiere den Prozess fÃ¼r Beschaffungen.",
+      content: "Analysiere den Prozess für Beschaffungen.",
     },
   ],
 });
@@ -134,7 +134,7 @@ async def list_resources() -> list[Resource]:
             uri="skill://musk-algorithm",
             name="Musk-Algorithmus",
             mimeType="text/markdown",
-            description="5-Schritte-Prozessanalyse fÃ¼r Ã¶ffentliche Verwaltung"
+            description="5-Schritte-Prozessanalyse für öffentliche Verwaltung"
         )
     ]
 
@@ -155,7 +155,7 @@ if __name__ == "__main__":
 
 ### Schritt 2: MCP-Server in Claude Desktop registrieren
 
-FÃ¼ge in `~/Library/Application Support/Claude/claude_desktop_config.json` hinzu:
+Füge in `~/Library/Application Support/Claude/claude_desktop_config.json` hinzu:
 
 ```json
 {
@@ -170,19 +170,19 @@ FÃ¼ge in `~/Library/Application Support/Claude/claude_desktop_config.json` hin
 
 ### Schritt 3: Claude Desktop neu starten
 
-Der Skill steht jetzt als Resource zur VerfÃ¼gung.
+Der Skill steht jetzt als Resource zur Verfügung.
 
 ---
 
 ## Option 4: Lokale Datei-Referenz (Schnelltest)
 
-FÃ¼r schnelles Testen ohne dauerhafte Installation:
+Für schnelles Testen ohne dauerhafte Installation:
 
 1. Lade `SKILL.md` herunter
 2. In Claude.ai: Lade die Datei in einen Chat hoch
-3. Schreibe: "Verwende die Methodik aus dieser Datei fÃ¼r folgende Analyse: [dein Prozess]"
+3. Schreibe: "Verwende die Methodik aus dieser Datei für folgende Analyse: [dein Prozess]"
 
-**Nachteil:** Funktioniert nur fÃ¼r den aktuellen Chat, nicht persistent.
+**Nachteil:** Funktioniert nur für den aktuellen Chat, nicht persistent.
 
 ---
 
@@ -190,14 +190,14 @@ FÃ¼r schnelles Testen ohne dauerhafte Installation:
 
 ### "Skill nicht gefunden"
 - Stelle sicher, dass die Datei korrekt hochgeladen wurde
-- PrÃ¼fe, ob der Skill in den Einstellungen aktiviert ist
+- Prüfe, ob der Skill in den Einstellungen aktiviert ist
 
 ### "Skill funktioniert nicht wie erwartet"
 - Stelle sicher, dass du die aktuellste Version der `SKILL.md` verwendest
-- PrÃ¼fe, ob der Skill-Inhalt vollstÃ¤ndig ist (15 KB GrÃ¶sse)
+- Prüfe, ob der Skill-Inhalt vollständig ist (15 KB Grösse)
 
 ### API-Integration: "System Prompt zu lang"
-- Der Skill ist ca. 15 KB gross â€“ verwende ein Modell mit grossem Context Window (z.B. Claude Sonnet 4)
+- Der Skill ist ca. 15 KB gross – verwende ein Modell mit grossem Context Window (z.B. Claude Sonnet 4)
 - Alternativ: Komprimiere den Skill auf die Kernschritte
 
 ---
@@ -205,15 +205,14 @@ FÃ¼r schnelles Testen ohne dauerhafte Installation:
 ## Best Practices
 
 1. **Projekt-spezifische Aktivierung**: Aktiviere den Skill nur in Projekten, wo Prozessoptimierung relevant ist
-2. **Kombination mit anderen Skills**: Der Musk-Algorithmus lÃ¤sst sich gut kombinieren mit:
-   - Dokumenten-Erstellungs-Skills (fÃ¼r Berichte)
-   - Datenanalyse-Skills (fÃ¼r Kennzahlen)
-3. **RegelmÃ¤ssige Updates**: PrÃ¼fe monatlich auf neue Versionen im GitHub-Repo
+2. **Kombination mit anderen Skills**: Der Musk-Algorithmus lässt sich gut kombinieren mit:
+   - Dokumenten-Erstellungs-Skills (für Berichte)
+   - Datenanalyse-Skills (für Kennzahlen)
+3. **Regelmässige Updates**: Prüfe monatlich auf neue Versionen im GitHub-Repo
 
 ---
 
 ## Support
 
 Bei Fragen oder Problemen:
-- Ã–ffne ein [GitHub Issue](https://github.com/[dein-username]/musk-algorithm-skill/issues)
-- Kontaktiere: [deine-email@example.com]
+- Öffne ein [GitHub Issue](https://github.com/malkreide/musk-algorithm-skill/issues)
